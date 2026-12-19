@@ -1,3 +1,8 @@
+<img width="939" height="651" alt="Cpu Boost" src="https://github.com/user-attachments/assets/f921e1a2-0b6a-4825-9ad7-43cd17c88d5f" />
+
+
+
+
 # CPU Boost
 
 **CPU Boost** is a Windows utility designed to provide greater control over CPU performance, boost behavior, and power management through a simple graphical interface.
