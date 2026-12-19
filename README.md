@@ -15,7 +15,6 @@ The main goal is to make processor configuration easier, allowing users to adjus
 - **Maximum CPU Frequency:** Set frequency limits to help manage processor temperatures and power consumption.
 - **Processor Management:** Adjust available CPU performance settings.
 - **Restore Previous Settings:** Restore previously saved processor configurations.
-- **Real-Time Monitoring:** Monitor processor behavior and relevant performance information.
 - **Graphical Interface:** Manage CPU settings through an accessible and straightforward interface.
 
 ### Compatibility
